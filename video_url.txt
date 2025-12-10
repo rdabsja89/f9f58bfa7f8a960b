@@ -1,0 +1,5 @@
+Player URL:
+https://rdabsja89.github.io/player/?list=https://raw.githubusercontent.com/rdabsja89/f9f58bfa7f8a960b/refs/heads/master/github_master.m3u8
+
+Direct Playlist URL:
+https://raw.githubusercontent.com/rdabsja89/f9f58bfa7f8a960b/refs/heads/master/github_master.m3u8
